@@ -21,6 +21,12 @@ InkSight reports a mean update completion rate of **8.142 FPS** for a Snake demo
 
 游戏测试平均完成率包含高压安全换气开销。8 FPS 档采用差分更新；768 × 552 是游戏画布大小，而非每帧写入的像素面积。14 FPS 为速度探索结果，不能等同于高画质或长时间稳定运行。电子书约 0.41 秒为报告中的单页处理耗时，实际测试翻页节拍为 2 秒。
 
+## Hardware demo / 真实硬件高刷演示
+
+[观看实屏视频（MP4，47.7 秒，540p，30 FPS）](../media/inksight-v053-web-demo.mp4) · [直接下载](https://raw.githubusercontent.com/heyouqian1-alt/InkSight-Huawei-EPaper-Lab/main/media/inksight-v053-web-demo.mp4)
+
+视频为实际台架演示的网页压缩版，保持原播放速度；视频编码帧率不等同于面板实际光学刷新率。
+
 ## Engineering contributions / 技术进展
 
 - 针对当前面板批次优化黑白转换的驱动时序，降低擦白发黄与黑残影。
@@ -30,7 +36,7 @@ InkSight reports a mean update completion rate of **8.142 FPS** for a Snake demo
 
 ## Evidence and limitations / 证据边界
 
-结果来自项目研发报告中的真实台架遥测及操作者光学目检，尚未提供本次可公开的原始视频、逐帧光学测量和长期可靠性数据。未验证全部面板批次。不宣称全球首创、世界纪录、四色同时高刷或 8 FPS 全像素刷新；欢迎社区提供同类公开实测结果进行比较。
+结果来自项目研发报告中的真实台架遥测及操作者光学目检，已附实屏演示压缩视频，但尚未提供逐帧光学测量和长期可靠性数据。未验证全部面板批次。不宣称全球首创、世界纪录、四色同时高刷或 8 FPS 全像素刷新；欢迎社区提供同类公开实测结果进行比较。
 
 Next steps: continuous e-book page turns, static native-color regions combined with fast monochrome content, improved thin-text contrast, cross-panel replication, and endurance testing.
 
